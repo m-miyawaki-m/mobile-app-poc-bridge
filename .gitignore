@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Android / Capacitor (scaffold 後に有効化される想定)
+android/build/
+android/.gradle/
+android/app/build/
+android/local.properties
+android/captures/
+*.apk
+*.aab
